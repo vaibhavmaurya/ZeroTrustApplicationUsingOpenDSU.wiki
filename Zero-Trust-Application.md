@@ -7,7 +7,7 @@
 
 ## Self Sovereign Client Application
 
-![SSApp](https://drive.google.com/file/d/1PB4uxm3bBuZ8UeANaLj4be8cw_wny8ZQ/view?usp=sharing)
+![SSApp](https://github.com/vaibhavmaurya/ZeroTrustApplicationUsingOpenDSU/blob/main/doc/images/Client%20Application-SSApp.drawio.png)
 
 
 ## Service Market Place
