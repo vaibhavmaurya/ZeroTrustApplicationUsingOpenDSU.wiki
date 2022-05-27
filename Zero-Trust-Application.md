@@ -7,7 +7,7 @@
 
 ## Self Sovereign Client Application
 
-![SSApp](https://drive.google.com/file/d/1nCIQsYrRNSIvj4bzkcf9H-JGQgDCDOVc/view?usp=sharing)
+![SSApp](https://drive.google.com/file/d/1PB4uxm3bBuZ8UeANaLj4be8cw_wny8ZQ/view?usp=sharing)
 
 
 ## Service Market Place
