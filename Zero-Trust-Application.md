@@ -41,6 +41,9 @@ Now the DSU agent encapsulates the [Resolver](https://opendsu.com/openDSU/rfc028
 There is a better way to run an agent in the browser is WASM or WASI, so may be in future I'll rewrite the resolver in Go, which can easily be embedded in the browser and can be completely decoupled with any web framework.
 
 _**TODO**_
+
+***
+
 [ ] Explore WASM and WASI Nodejs
  
 
