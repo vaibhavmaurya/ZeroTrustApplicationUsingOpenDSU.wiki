@@ -41,6 +41,8 @@ _Exploring more options._
 
 There is a better way to run an agent in the browser is WASM or WASI, so may be in future I'll rewrite the resolver in Go, which can easily be embedded in the browser and can support any web framework.
 
+The DSU agent also encapsulates the Service Router. Any application loaded in the Application Launchpad have their own set of service logic and calls. The Service Router routes the request and response as per the individual application. 
+
 _**TODO**_
 
 
