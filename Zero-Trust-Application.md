@@ -33,12 +33,13 @@ Launchpad can be based on any framework, which supports MVC design pattern. Appl
 The web artefacts in the [SSApp architecture](https://opendsu.com/openDSU/rfc028) are stored in the remote location as DSU. Here I would like to take another idea, since in a true MVC design pattern, it would be enough to use DSU for the Model only.
 
 #### DSU Agent
-Now the DSU agent encapsulates the [Resolver](https://opendsu.com/openDSU/rfc028). Resolver uses [KeySSI](https://opendsu.com/keyssi/rfc002) to create [DSU Object](https://opendsu.com/sdk-basics/rfc063), which is further used to store and anchor the data. DSU Agent can run on local and personal devices.
-[OpenDSU SSApp](https://opendsu.com/openDSU/rfc028) currently can run in a JavaScript VMs, I am still exploring this part. DSU agent can be any one of the below.
+The DSU agent encapsulates the [Resolver](https://opendsu.com/openDSU/rfc028). Resolver uses [KeySSI](https://opendsu.com/keyssi/rfc002) to create [DSU Object](https://opendsu.com/sdk-basics/rfc063), which is further used to store and anchor the data. DSU Agent is recommended to run on local and personal devices.
+[OpenDSU SSApp](https://opendsu.com/openDSU/rfc028) currently can run in a JavaScript VMs, though I am still exploring this part. DSU agent can be any one of the below.
 1. Any Nodejs server running locally inside the [Electronjs (Desktop/Mobile application framework)](https://www.electronjs.org)
 2. Running in the browser as extension together with the static page.
+_Exploring more options._
 
-There is a better way to run an agent in the browser is WASM or WASI, so may be in future I'll rewrite the resolver in Go, which can easily be embedded in the browser and can be completely decoupled with any web framework.
+There is a better way to run an agent in the browser is WASM or WASI, so may be in future I'll rewrite the resolver in Go, which can easily be embedded in the browser and can support any web framework.
 
 _**TODO**_
 
