@@ -42,7 +42,6 @@ There is a better way to run an agent in the browser is WASM or WASI, so may be 
 
 _**TODO**_
 
-***
 
 [ ] Explore WASM and WASI Nodejs
  
