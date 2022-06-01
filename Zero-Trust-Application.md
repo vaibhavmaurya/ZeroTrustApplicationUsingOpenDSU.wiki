@@ -25,6 +25,17 @@ Let's start with the user/client side of the large solution.
 
 ![SSApp](https://github.com/vaibhavmaurya/ZeroTrustApplicationUsingOpenDSU/blob/main/doc/images/Client%20Application-SSApp.drawio.png)
 
+Self Sovereign Client Application has two major components.
+
+#### Web Application Launchpad
+Launchpad can be based on any framework, which supports MVC design pattern. Application pages can be loaded based on the Frontend Router. The Frontend Router contains the application location in the server. Though as per the [SSApp Architecture in OpenDSU](https://opendsu.com/openDSU/rfc028), usage of Webcardinal is recommended but in my opinion the Launchpad as a concept should agree with the current frontend frameworks and the best practices.
+
+The web artefacts in the [SSApp architecture](https://opendsu.com/openDSU/rfc028) are stored in the remote location as DSU. Here I would like to take another idea, since in a true MVC design pattern, it may be necessary to secure the Model but the views and the controllers as DSU sound overkill.
+
+
+
+   
+
 
 ## Service Market Place
 
